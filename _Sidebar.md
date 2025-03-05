@@ -1,4 +1,4 @@
-[[Home]]
-[[Installation]]
-[[Configuration]]
-[[Customisation]]
+* [[Home]]
+* [[Installation]]
+* [[Configuration]]
+* [[Customisation]]
