@@ -50,3 +50,55 @@ Enable this option to hide the footer of the CAPTCHA control, where you see the 
 **Hide logo**
 
 Enable this option to hide the ALTCHA logo shown to the right hand side of the control.
+
+## Advanced
+
+In this configuration tab you can optionally change the look and feel of the ALTCHA user interface. If you prefer more control over that please see the [[Customisation]] page.
+
+Due to limitations in Joomla's colour field any value which results in a transparent color (`transparent`, `none`, `inherited`, etc) will NOT result in a transparent colour. Instead, the default colour defined in the base CSS file will be used. If you want to use transparent backgrounds, colours with transparency, etc please see the [[Customisation]] page.
+
+**Customise look & feel**.
+
+Enable this option to change the way the ALTCHA user interface looks like. Enabling this option will show you the options detailed below.
+
+**Border width**.
+
+The thickness of the border surrounding the control. Enter a value with units. Default: `1px`.
+
+**Border radius**.
+
+The radius of the border rounded corners. Enter a value with units. Use <code>0</code> for square corners. Default: `3px`.
+
+**Maximum width**.
+
+The maximum width of the control. Enter a value with units. Default: `260px`.
+
+**Background colour**.
+
+The background colour of the control. Default: `#ffffff`.
+
+**Border colour**.
+
+The colour of the border surrounding the control. Default: ``#a0a0a0.
+
+**Text colour**.
+
+The colour of the text inside the control. Default: no selection; uses the inherited colour from the HTML document.
+
+**Focused border colour**.
+
+The colour of the border surrounding the control, when the control is focused. Default: no selection; uses the same colour as the Border Colour.
+
+**Error text colour**.
+
+The colour of text inside the control indicating an error has occurred. Default: `#f23939`.
+
+**Footer background**.
+
+The background colour of the control's footer, where the “Protected by” text is shown. Default: `#f4f4f4`.
+
+**Customise Dark Mode colours**.
+
+Enable this option to change the way the ALTCHA user interface looks like when your site is displayed in Dark Mode. Enabling this option will show you the options detailed below.
+
+ℹ️ The colours defined in the options below will be applied when this option is enabled, and the browser's `prefers-color-scheme` media selector is set to `dark`. If you are using a different way to determine when your site is displayed in Dark Mode you will have to use custom CSS as described in the [[Customisation]] page.
