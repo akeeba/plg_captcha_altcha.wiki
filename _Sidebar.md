@@ -2,3 +2,4 @@
 * [[Installation]]
 * [[Configuration]]
 * [[Customisation]]
+* [[Translations]]
