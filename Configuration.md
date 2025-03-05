@@ -102,3 +102,27 @@ The background colour of the control's footer, where the “Protected by” text
 Enable this option to change the way the ALTCHA user interface looks like when your site is displayed in Dark Mode. Enabling this option will show you the options detailed below.
 
 ℹ️ The colours defined in the options below will be applied when this option is enabled, and the browser's `prefers-color-scheme` media selector is set to `dark`. If you are using a different way to determine when your site is displayed in Dark Mode you will have to use custom CSS as described in the [[Customisation]] page.
+
+**Background colour**.
+
+The background colour of the control. Default: `#222222`.
+
+**Border colour**.
+
+The colour of the border surrounding the control. Default: ``#a0a0a0.
+
+**Text colour**.
+
+The colour of the text inside the control. Default: no selection; uses the inherited colour from the HTML document.
+
+**Focused border colour**.
+
+The colour of the border surrounding the control, when the control is focused. Default: no selection; uses the same colour as the Border Colour.
+
+**Error text colour**.
+
+The colour of text inside the control indicating an error has occurred. Default: `#f23939`.
+
+**Footer background**.
+
+The background colour of the control's footer, where the “Protected by” text is shown. Default: `#393939`.
