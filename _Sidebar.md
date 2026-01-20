@@ -3,3 +3,4 @@
 * [[Configuration]]
 * [[Customisation]]
 * [[Translations]]
+* [[FAQ]]
